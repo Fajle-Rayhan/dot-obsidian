@@ -1,0 +1,7 @@
+# ignore everything 
+*
+
+# don't ignore !file !folders/
+!.gitignore
+!.obsidian/
+!.obsidian/**

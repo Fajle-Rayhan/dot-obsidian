@@ -1,0 +1,26 @@
+{
+  "pinned": [
+    "workspace:split-vertical",
+    "workspace:split-horizontal",
+    "workspace:toggle-stacked-tabs",
+    "workspace:copy-path",
+    "workspace:copy-url",
+    "workspace:undo-close-pane",
+    "workspace:export-pdf",
+    "workspace:show-trash",
+    "app:open-vault",
+    "open-with-default-app:open",
+    "file-explorer:move-file",
+    "open-with-default-app:show",
+    "editor:toggle-source",
+    "theme:use-dark",
+    "theme:use-light",
+    "theme:switch",
+    "app:toggle-ribbon",
+    "editor:clear-formatting",
+    "editor:insert-footnote",
+    "editor:delete-paragraph",
+    "editor:add-cursor-below",
+    "editor:toggle-spellcheck"
+  ]
+}
